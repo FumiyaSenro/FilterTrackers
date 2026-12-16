@@ -12,7 +12,7 @@ Special thanks to the original author for their continuous maintenance and hard 
 
 ### Updated：2026-12-16
 
-- **Filtered Tracker list：**（87 trackers）
+- **Filtered Tracker list：**（86 trackers）
  _**https://fumiyasenro.github.io/FilterTrackers/trackers.txt**_
 
 ### ⚠️ Disclaimer

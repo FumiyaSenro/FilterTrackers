@@ -12,7 +12,7 @@
 
 ### 更新时间：2026-12-16
 
-- **过滤列表：**（87个）
+- **过滤列表：**（86个）
  _**https://fumiyasenro.github.io/FilterTrackers/trackers.txt**_
 
 ### ⚠️ 免责声明
