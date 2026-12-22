@@ -10,7 +10,7 @@
 👉 [TrackersListCollection](https://github.com/XIU2/TrackersListCollection)
 感谢原作者的辛勤维护。
 
-### 更新时间：2026-12-21
+### 更新时间：2026-12-22
 
 - **过滤列表：**（86个）
  _**https://fumiyasenro.github.io/FilterTrackers/trackers.txt**_
