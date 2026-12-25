@@ -38,7 +38,7 @@ jobs:
           echo "正在过滤黑名单域名..."
           # 【核心过滤区】以后想拉黑新域名，加在 | 后面即可
           # 加 || true 防止 grep 匹配不到内容时返回非 0 退出码导致脚本中断
-          grep -v -E "qu\.ax" raw.txt > clean.txt || true
+          grep -v -E "qu\.ax|track3r.site" raw.txt > clean.txt || true
           
           echo "正在生成带空行的排版格式..."
           # 1. 先删除所有空行，保证数据绝对干净
